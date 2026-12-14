@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --paper-bg: #FAF7F0;
+    --paper-card: #FFFFFF;
+    --paper-border: #E8DFCE;
+    --ink-primary: #1F2937;
+    --ink-secondary: #5B6472;
+    --vowel: #E11D48;
+    --consonant: #0284C7;
+    --magic-e: #7C3AED;
+    --emerald: #10B981;
+  }
+
+  html {
+    font-family: "Nunito", "Quicksand", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--paper-bg);
+    background-image: radial-gradient(#E3DAC5 0.75px, transparent 0.75px);
+    background-size: 20px 20px;
+    color: var(--ink-primary);
+  }
+}
+
+.paper-card {
+  background: var(--paper-card);
+  border: 1.5px solid var(--paper-border);
+  box-shadow: 0 4px 16px rgba(105, 86, 52, 0.06);
+}
+
+.touch-btn {
+  min-height: 44px;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.english-display {
+  font-family: "Comic Sans MS", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  letter-spacing: 0.015em;
+}
+
+/* Four-line English handwriting guide background */
+.four-line-grid {
+  background-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    transparent 16%,
+    rgba(244, 63, 94, 0.25) 16%,
+    rgba(244, 63, 94, 0.25) 18%,
+    transparent 18%,
+    transparent 40%,
+    rgba(14, 165, 233, 0.35) 40%,
+    rgba(14, 165, 233, 0.35) 42%,
+    transparent 42%,
+    transparent 68%,
+    rgba(244, 63, 94, 0.35) 68%,
+    rgba(244, 63, 94, 0.35) 70%,
+    transparent 70%,
+    transparent 88%,
+    rgba(14, 165, 233, 0.25) 88%,
+    rgba(14, 165, 233, 0.25) 90%,
+    transparent 90%
+  );
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-pop {
+  animation: popIn 0.25s ease-out both;
+}
+
+@keyframes soundBar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-sound-bar {
+  animation: soundBar 0.7s ease-in-out infinite;
+  transform-origin: bottom;
+}
