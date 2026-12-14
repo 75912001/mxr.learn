@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "activeLearnerId": "default",
+  "learners": {
+    "default": {
+      "id": "default",
+      "name": "小探索家",
+      "gradeLabel": "小学三年级",
+      "createdAt": "2026-12-14T08:50:00.000Z",
+      "settings": {
+        "autoReadQuestion": false,
+        "soundEnabled": true,
+        "eyeCareMode": true
+      },
+      "progressByKp": {},
+      "mistakes": {},
+      "sessions": []
+    }
+  },
+  "updatedAt": "2026-12-14T08:50:00.000Z"
+}

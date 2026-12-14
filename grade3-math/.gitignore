@@ -1,0 +1,7 @@
+node_modules
+dist
+*.tsbuildinfo
+data/*.tmp
+data/*.backup.json
+*.log
+.DS_Store
