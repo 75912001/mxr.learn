@@ -184,15 +184,15 @@ export const AppShell: React.FC<AppShellProps> = ({ activeTab, onNavigate, child
               电脑和 iPad / 平板连在同一个 Wi-Fi 下，用平板浏览器打开以下地址即可直接点读学习，进度自动写入电脑本地 JSON 存档：
             </p>
             <div className="rounded-2xl bg-sky-50 border border-sky-200 p-3.5 space-y-1.5 text-xs font-mono">
-              <div className="font-sans font-bold text-sky-800 mb-1">可用访问地址：</div>
+              <div className="font-sans font-bold text-sky-800 mb-1">平板访问地址</div>
               {netInfo?.lanUrls && netInfo.lanUrls.length > 0 ? (
                 netInfo.lanUrls.map((url) => (
-                  <div key={url} className="bg-white px-2.5 py-1.5 rounded-lg border border-sky-100 text-sky-900">
+                  <a key={url} href={url} className="block bg-white px-2.5 py-1.5 rounded-lg border border-sky-100 text-sky-900 hover:underline">
                     {url}
-                  </div>
+                  </a>
                 ))
               ) : (
-                <div className="text-stone-500">本机地址：{netInfo?.localUrl ?? 'http://localhost:5174'}</div>
+                <div className="text-stone-500">暂未检测到平板可用的局域网地址。</div>
               )}
             </div>
             {netInfo?.storePath && (

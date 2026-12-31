@@ -1,7 +1,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import os from 'node:os';
+import { getLanAddresses } from '../../shared/lanAddresses.mjs';
 
 const PORT = Number(process.env.PORT || 4174);
 const DIST_DIR = path.resolve(process.cwd(), 'dist');
@@ -21,18 +21,6 @@ const MIME_TYPES = {
 
 function ensureDataDir() {
   if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
-}
-
-function getLanAddresses() {
-  const nets = os.networkInterfaces();
-  const ips = [];
-  for (const iface of Object.values(nets)) {
-    if (!iface) continue;
-    for (const entry of iface) {
-      if (entry.family === 'IPv4' && !entry.internal) ips.push(entry.address);
-    }
-  }
-  return ips;
 }
 
 function sendJson(res, code, data) {

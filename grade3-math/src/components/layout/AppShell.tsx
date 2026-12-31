@@ -190,21 +190,22 @@ export const AppShell: React.FC<AppShellProps> = ({ activeTab, onNavigate, child
               </button>
             </div>
             <p className="text-sm text-stone-600 leading-relaxed">
-              只要平板（iPad / 安卓平板）和这台电脑连在<strong>同一个 Wi-Fi</strong> 下，在平板浏览器地址栏输入下面任意局域网地址即可学习，错题与进度共用电脑上的同一份本地文件！
+              平板和电脑连接<strong>同一个 Wi-Fi</strong>后，在平板浏览器打开下方地址。错题和学习进度会保存到电脑。
             </p>
             <div className="space-y-2">
               {netInfo?.lanUrls && netInfo.lanUrls.length > 0 ? (
                 netInfo.lanUrls.map((url) => (
-                  <div
+                  <a
                     key={url}
-                    className="px-4 py-2.5 rounded-xl bg-sky-50 border border-sky-200 font-mono text-sm font-bold text-sky-900 select-all"
+                    href={url}
+                    className="block px-4 py-2.5 rounded-xl bg-sky-50 border border-sky-200 font-mono text-sm font-bold text-sky-900 hover:underline"
                   >
                     {url}
-                  </div>
+                  </a>
                 ))
               ) : (
                 <div className="px-4 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-sm text-stone-600">
-                  本机访问：{window.location.origin}
+                  暂未检测到平板可用的局域网地址。
                 </div>
               )}
             </div>

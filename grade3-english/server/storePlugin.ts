@@ -1,8 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import os from 'node:os';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import type { Plugin } from 'vite';
+import { getLanAddresses } from '../../shared/lanAddresses.mjs';
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const STORE_FILE = path.join(DATA_DIR, 'learning-store.json');
@@ -12,20 +12,6 @@ function ensureDataDir() {
   if (!fs.existsSync(DATA_DIR)) {
     fs.mkdirSync(DATA_DIR, { recursive: true });
   }
-}
-
-export function getLanAddresses(): string[] {
-  const nets = os.networkInterfaces();
-  const addresses: string[] = [];
-  for (const iface of Object.values(nets)) {
-    if (!iface) continue;
-    for (const entry of iface) {
-      if (entry.family === 'IPv4' && !entry.internal) {
-        addresses.push(entry.address);
-      }
-    }
-  }
-  return addresses;
 }
 
 export function readStoreFile(): string | null {
