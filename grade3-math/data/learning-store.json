@@ -12,10 +12,429 @@
         "soundEnabled": true,
         "eyeCareMode": true
       },
-      "progressByKp": {},
-      "mistakes": {},
-      "sessions": []
+      "progressByKp": {
+        "u1-1-kp1-seconds": {
+          "kpId": "u1-1-kp1-seconds",
+          "completedGuidedTaskIds": [
+            "time-task-1",
+            "time-task-2"
+          ],
+          "visitedSteps": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "answeredQuestionIds": [
+            "u1-1-kp1-q007",
+            "u1-1-kp1-q001",
+            "u1-1-kp1-q068",
+            "u1-1-kp1-q070",
+            "u1-1-kp1-q091",
+            "u1-1-kp1-q005",
+            "u1-1-kp1-q023",
+            "u1-1-kp1-q059",
+            "u1-1-kp1-q038",
+            "u1-1-kp1-q096",
+            "u1-1-kp1-q025",
+            "u1-1-kp1-q027",
+            "u1-1-kp1-q077",
+            "u1-1-kp1-q051",
+            "u1-1-kp1-q098",
+            "u1-1-kp1-q011",
+            "u1-1-kp1-q004",
+            "u1-1-kp1-q073",
+            "u1-1-kp1-q054",
+            "u1-1-kp1-q092",
+            "u1-1-kp1-q034",
+            "u1-1-kp1-q019",
+            "u1-1-kp1-q047",
+            "u1-1-kp1-q061",
+            "u1-1-kp1-q087",
+            "u1-1-kp1-q003",
+            "u1-1-kp1-q002",
+            "u1-1-kp1-q006",
+            "u1-1-kp1-q022",
+            "u1-1-kp1-q075",
+            "u1-1-kp1-q039",
+            "u1-1-kp1-q049",
+            "u1-1-kp1-q050",
+            "u1-1-kp1-q090",
+            "u1-1-kp1-q082"
+          ],
+          "correctQuestionIds": [
+            "u1-1-kp1-q007",
+            "u1-1-kp1-q001",
+            "u1-1-kp1-q068",
+            "u1-1-kp1-q070",
+            "u1-1-kp1-q091",
+            "u1-1-kp1-q005",
+            "u1-1-kp1-q023",
+            "u1-1-kp1-q059",
+            "u1-1-kp1-q038",
+            "u1-1-kp1-q096",
+            "u1-1-kp1-q025",
+            "u1-1-kp1-q027",
+            "u1-1-kp1-q077",
+            "u1-1-kp1-q051",
+            "u1-1-kp1-q098",
+            "u1-1-kp1-q011",
+            "u1-1-kp1-q004",
+            "u1-1-kp1-q073",
+            "u1-1-kp1-q054",
+            "u1-1-kp1-q092",
+            "u1-1-kp1-q034",
+            "u1-1-kp1-q019",
+            "u1-1-kp1-q047",
+            "u1-1-kp1-q061",
+            "u1-1-kp1-q087",
+            "u1-1-kp1-q003",
+            "u1-1-kp1-q002",
+            "u1-1-kp1-q006",
+            "u1-1-kp1-q022",
+            "u1-1-kp1-q075",
+            "u1-1-kp1-q039",
+            "u1-1-kp1-q049",
+            "u1-1-kp1-q050",
+            "u1-1-kp1-q090",
+            "u1-1-kp1-q082"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:38:23.551Z"
+        },
+        "u1-7-kp1-concept": {
+          "kpId": "u1-7-kp1-concept",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1
+          ],
+          "answeredQuestionIds": [],
+          "correctQuestionIds": [],
+          "bestAccuracy": 0,
+          "stars": 0,
+          "lastStudiedAt": "2026-12-31T14:38:52.343Z"
+        },
+        "u1-7-kp2-formula": {
+          "kpId": "u1-7-kp2-formula",
+          "completedGuidedTaskIds": [
+            "peri-task-2"
+          ],
+          "visitedSteps": [
+            1
+          ],
+          "answeredQuestionIds": [],
+          "correctQuestionIds": [],
+          "bestAccuracy": 0,
+          "stars": 0,
+          "lastStudiedAt": "2026-12-31T14:39:07.054Z"
+        },
+        "u1-2-kp1-two-digit": {
+          "kpId": "u1-2-kp1-two-digit",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1
+          ],
+          "answeredQuestionIds": [],
+          "correctQuestionIds": [],
+          "bestAccuracy": 0,
+          "stars": 0,
+          "lastStudiedAt": "2026-12-31T14:39:23.436Z"
+        },
+        "u1-8-kp1-meaning": {
+          "kpId": "u1-8-kp1-meaning",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "answeredQuestionIds": [
+            "u1-8-kp1-q026",
+            "u1-8-kp1-q005",
+            "u1-8-kp1-q044",
+            "u1-8-kp1-q069",
+            "u1-8-kp1-q019",
+            "u1-8-kp1-q025",
+            "u1-8-kp1-q016",
+            "u1-8-kp1-q057",
+            "u1-8-kp1-q062",
+            "u1-8-kp1-q096"
+          ],
+          "correctQuestionIds": [
+            "u1-8-kp1-q026",
+            "u1-8-kp1-q005",
+            "u1-8-kp1-q044",
+            "u1-8-kp1-q069",
+            "u1-8-kp1-q019",
+            "u1-8-kp1-q025",
+            "u1-8-kp1-q016",
+            "u1-8-kp1-q057",
+            "u1-8-kp1-q062",
+            "u1-8-kp1-q096"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:46:44.114Z"
+        },
+        "u1-8-kp2-compare": {
+          "kpId": "u1-8-kp2-compare",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "answeredQuestionIds": [
+            "u1-8-kp2-q014",
+            "u1-8-kp2-q034"
+          ],
+          "correctQuestionIds": [
+            "u1-8-kp2-q014",
+            "u1-8-kp2-q034"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:43:33.887Z"
+        },
+        "u2-7-kp1-meaning": {
+          "kpId": "u2-7-kp1-meaning",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            3
+          ],
+          "answeredQuestionIds": [
+            "u2-7-kp1-q024",
+            "u2-7-kp1-q022",
+            "u2-7-kp1-q044",
+            "u2-7-kp1-q055",
+            "u2-7-kp1-q100"
+          ],
+          "correctQuestionIds": [
+            "u2-7-kp1-q024",
+            "u2-7-kp1-q022",
+            "u2-7-kp1-q044",
+            "u2-7-kp1-q055",
+            "u2-7-kp1-q100"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:49:27.918Z"
+        },
+        "u1-3-kp1-mm-dm": {
+          "kpId": "u1-3-kp1-mm-dm",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1
+          ],
+          "answeredQuestionIds": [],
+          "correctQuestionIds": [],
+          "bestAccuracy": 0,
+          "stars": 0,
+          "lastStudiedAt": "2026-12-31T14:47:35.814Z"
+        }
+      },
+      "mistakes": {
+        "u1-8-kp2-q034": {
+          "questionId": "u1-8-kp2-q034",
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp2-compare",
+          "prompt": "在括号里填入正确的符号：5/6 （  ） 2/6",
+          "correctAnswer": ">",
+          "explanation": [
+            "分母都是 6（每份大小一样），直接比分子：5 > 2，所以 5/6 > 2/6。"
+          ],
+          "labPreset": {
+            "unitId": "u1-8-fractions",
+            "mode": "compare",
+            "shape": "bar",
+            "leftNum": 5,
+            "leftDen": 6,
+            "rightNum": 2,
+            "rightDen": 6,
+            "note": "重叠比较 5/6 和 2/6"
+          },
+          "wrongAnswers": [
+            "<"
+          ],
+          "misconceptionId": "fraction_larger_denom",
+          "wrongCount": 1,
+          "consecutiveCorrect": 2,
+          "mastered": true,
+          "lastWrongAt": "2026-12-31T14:41:46.152Z",
+          "lastReviewedAt": "2026-12-31T14:43:32.453Z",
+          "nextReviewAt": "2027-01-01T02:41:55.065Z"
+        },
+        "u1-8-kp1-q019": {
+          "questionId": "u1-8-kp1-q019",
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp1-meaning",
+          "prompt": "下面这个图形被平均分成了 5 份，涂色部分用分数表示是（  ）",
+          "correctAnswer": "2/5",
+          "explanation": [
+            "先数一共平均分成了 5 份，写在分数线下面（分母 = 5）。",
+            "再数涂了颜色的有 2 份，写在分数线上面（分子 = 2），所以是 2/5（读作五分之二）。"
+          ],
+          "labPreset": {
+            "unitId": "u1-8-fractions",
+            "mode": "explore",
+            "shape": "pizza",
+            "leftNum": 2,
+            "leftDen": 5,
+            "note": "查看 2/5 图示"
+          },
+          "wrongAnswers": [
+            "5/2"
+          ],
+          "misconceptionId": "numerator_denom_swap",
+          "wrongCount": 1,
+          "consecutiveCorrect": 2,
+          "mastered": true,
+          "lastWrongAt": "2026-12-31T14:44:42.576Z",
+          "lastReviewedAt": "2026-12-31T14:45:17.225Z",
+          "nextReviewAt": "2027-01-01T02:44:50.223Z"
+        }
+      },
+      "sessions": [
+        {
+          "unitId": "u2-7-decimals",
+          "kpId": "u2-7-kp1-meaning",
+          "mode": "standard",
+          "total": 5,
+          "correct": 5,
+          "accuracy": 100,
+          "durationSec": 58,
+          "misconceptionCounts": {},
+          "id": "sess_1798728567918",
+          "completedAt": "2026-12-31T14:49:27.918Z"
+        },
+        {
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp1-meaning",
+          "mode": "standard",
+          "total": 5,
+          "correct": 5,
+          "accuracy": 100,
+          "durationSec": 79,
+          "misconceptionCounts": {},
+          "id": "sess_1798728404114",
+          "completedAt": "2026-12-31T14:46:44.114Z"
+        },
+        {
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp1-meaning",
+          "mode": "mistake-review",
+          "total": 1,
+          "correct": 1,
+          "accuracy": 100,
+          "durationSec": 2,
+          "misconceptionCounts": {},
+          "id": "sess_1798728318028",
+          "completedAt": "2026-12-31T14:45:18.028Z"
+        },
+        {
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp2-compare",
+          "mode": "mistake-review",
+          "total": 1,
+          "correct": 1,
+          "accuracy": 100,
+          "durationSec": 4,
+          "misconceptionCounts": {},
+          "id": "sess_1798728213887",
+          "completedAt": "2026-12-31T14:43:33.887Z"
+        },
+        {
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp2-compare",
+          "mode": "mistake-review",
+          "total": 1,
+          "correct": 1,
+          "accuracy": 100,
+          "durationSec": 2,
+          "misconceptionCounts": {},
+          "id": "sess_1798728116231",
+          "completedAt": "2026-12-31T14:41:56.231Z"
+        },
+        {
+          "unitId": "u1-1-time",
+          "kpId": "u1-1-kp1-seconds",
+          "mode": "standard",
+          "total": 10,
+          "correct": 10,
+          "accuracy": 100,
+          "durationSec": 40,
+          "misconceptionCounts": {},
+          "id": "sess_1798727756817",
+          "completedAt": "2026-12-31T14:35:56.817Z"
+        },
+        {
+          "unitId": "u1-1-time",
+          "kpId": "u1-1-kp1-seconds",
+          "mode": "standard",
+          "total": 5,
+          "correct": 5,
+          "accuracy": 100,
+          "durationSec": 25,
+          "misconceptionCounts": {},
+          "id": "sess_1798727698486",
+          "completedAt": "2026-12-31T14:34:58.486Z"
+        },
+        {
+          "unitId": "u1-1-time",
+          "kpId": "u1-1-kp1-seconds",
+          "mode": "standard",
+          "total": 5,
+          "correct": 5,
+          "accuracy": 100,
+          "durationSec": 27,
+          "misconceptionCounts": {},
+          "id": "sess_1798727672653",
+          "completedAt": "2026-12-31T14:34:32.653Z"
+        },
+        {
+          "unitId": "u1-1-time",
+          "kpId": "u1-1-kp1-seconds",
+          "mode": "standard",
+          "total": 5,
+          "correct": 5,
+          "accuracy": 100,
+          "durationSec": 25,
+          "misconceptionCounts": {},
+          "id": "sess_1798727645068",
+          "completedAt": "2026-12-31T14:34:05.068Z"
+        },
+        {
+          "unitId": "u1-1-time",
+          "kpId": "u1-1-kp1-seconds",
+          "mode": "standard",
+          "total": 5,
+          "correct": 5,
+          "accuracy": 100,
+          "durationSec": 34,
+          "misconceptionCounts": {},
+          "id": "sess_1798727614935",
+          "completedAt": "2026-12-31T14:33:34.935Z"
+        },
+        {
+          "unitId": "u1-1-time",
+          "kpId": "u1-1-kp1-seconds",
+          "mode": "standard",
+          "total": 5,
+          "correct": 5,
+          "accuracy": 100,
+          "durationSec": 31,
+          "misconceptionCounts": {},
+          "id": "sess_1798727576406",
+          "completedAt": "2026-12-31T14:32:56.406Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-14T08:50:00.000Z"
+  "updatedAt": "2026-12-31T14:49:27.918Z"
 }

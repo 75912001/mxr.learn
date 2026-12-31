@@ -14,10 +14,531 @@
         "soundEnabled": true,
         "showChineseHint": true
       },
-      "progressByKp": {},
-      "mistakes": {},
-      "sessions": []
+      "progressByKp": {
+        "e1-1-friends-kp1-phonics": {
+          "kpId": "e1-1-friends-kp1-phonics",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "answeredQuestionIds": [
+            "e1-1-friends-q-zh-to-en-8",
+            "e1-1-friends-q-listen-zh-4",
+            "e1-1-friends-q-listen-zh-8",
+            "e1-1-friends-q-zh-to-en-9",
+            "e1-1-friends-q-zh-to-en-3",
+            "e1-1-friends-q-zh-to-en-1",
+            "e1-1-friends-q-listen-zh-1",
+            "e1-1-friends-q-zh-to-en-6",
+            "e1-1-friends-q-listen-zh-7",
+            "e1-1-friends-q-listen-zh-9",
+            "e1-1-friends-q-listen-zh-2",
+            "e1-1-friends-q-zh-to-en-4",
+            "e1-1-friends-q-phonics-rule-4-1",
+            "e1-1-friends-q-phonics-rule-3-3",
+            "e1-1-friends-q-zh-to-en-2",
+            "e1-1-friends-q-zh-to-en-7",
+            "e1-1-friends-q-listen-zh-5",
+            "e1-1-friends-q-phonics-rule-2-2",
+            "e1-1-friends-q-phonics-rule-1-3",
+            "e1-1-friends-q-phonics-rule-4-3"
+          ],
+          "correctQuestionIds": [
+            "e1-1-friends-q-zh-to-en-8",
+            "e1-1-friends-q-listen-zh-4",
+            "e1-1-friends-q-listen-zh-8",
+            "e1-1-friends-q-zh-to-en-9",
+            "e1-1-friends-q-zh-to-en-3",
+            "e1-1-friends-q-zh-to-en-1",
+            "e1-1-friends-q-listen-zh-1",
+            "e1-1-friends-q-zh-to-en-6",
+            "e1-1-friends-q-listen-zh-7",
+            "e1-1-friends-q-listen-zh-9",
+            "e1-1-friends-q-listen-zh-2",
+            "e1-1-friends-q-zh-to-en-4",
+            "e1-1-friends-q-phonics-rule-4-1",
+            "e1-1-friends-q-phonics-rule-3-3",
+            "e1-1-friends-q-zh-to-en-2",
+            "e1-1-friends-q-zh-to-en-7",
+            "e1-1-friends-q-listen-zh-5",
+            "e1-1-friends-q-phonics-rule-2-2",
+            "e1-1-friends-q-phonics-rule-1-3",
+            "e1-1-friends-q-phonics-rule-4-3"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:21:01.779Z"
+        },
+        "e1-1-friends-kp2-dialogue": {
+          "kpId": "e1-1-friends-kp2-dialogue",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answeredQuestionIds": [
+            "e1-1-friends-q-dlg-reply-1-4",
+            "e1-1-friends-q-dlg-reply-1-2",
+            "e1-1-friends-q-dlg-listen-1-2",
+            "e1-1-friends-q-ctx-sent-1",
+            "e1-1-friends-q-ctx-sent-4",
+            "e1-1-friends-q-dlg-listen-2-3",
+            "e1-1-friends-q-ctx-sent-3",
+            "e1-1-friends-q-dlg-listen-1-3",
+            "e1-1-friends-q-dlg-listen-1-4",
+            "e1-1-friends-q-dlg-listen-2-2",
+            "e1-1-friends-q-dlg-listen-1-1",
+            "e1-1-friends-q-ctx-sent-5"
+          ],
+          "correctQuestionIds": [
+            "e1-1-friends-q-dlg-reply-1-4",
+            "e1-1-friends-q-dlg-reply-1-2",
+            "e1-1-friends-q-dlg-listen-1-2",
+            "e1-1-friends-q-ctx-sent-1",
+            "e1-1-friends-q-ctx-sent-4",
+            "e1-1-friends-q-dlg-listen-2-3",
+            "e1-1-friends-q-ctx-sent-3",
+            "e1-1-friends-q-dlg-listen-1-3",
+            "e1-1-friends-q-dlg-listen-1-4",
+            "e1-1-friends-q-dlg-listen-2-2",
+            "e1-1-friends-q-dlg-listen-1-1",
+            "e1-1-friends-q-ctx-sent-5"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:21:45.761Z"
+        },
+        "e1-1-friends-kp3-sentence": {
+          "kpId": "e1-1-friends-kp3-sentence",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answeredQuestionIds": [
+            "e1-1-friends-q-spell-2",
+            "e1-1-friends-q-order-1",
+            "e1-1-friends-q-order-3",
+            "e1-1-friends-q-judge-1",
+            "e1-1-friends-q-spell-1",
+            "e1-1-friends-q-spell-3",
+            "e1-1-friends-q-spell-6",
+            "e1-1-friends-q-spell-4",
+            "e1-1-friends-q-judge-3",
+            "e1-1-friends-q-judge-2",
+            "e1-1-friends-q-spell-5"
+          ],
+          "correctQuestionIds": [
+            "e1-1-friends-q-spell-2",
+            "e1-1-friends-q-order-1",
+            "e1-1-friends-q-order-3",
+            "e1-1-friends-q-judge-1",
+            "e1-1-friends-q-spell-1",
+            "e1-1-friends-q-spell-3",
+            "e1-1-friends-q-spell-6",
+            "e1-1-friends-q-spell-4",
+            "e1-1-friends-q-judge-3",
+            "e1-1-friends-q-judge-2",
+            "e1-1-friends-q-spell-5"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:22:58.475Z"
+        },
+        "e1-2-family-kp1-phonics": {
+          "kpId": "e1-2-family-kp1-phonics",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answeredQuestionIds": [
+            "e1-2-family-q-listen-zh-2",
+            "e1-2-family-q-zh-to-en-4",
+            "e1-2-family-q-zh-to-en-5",
+            "e1-2-family-q-phonics-rule-1-2",
+            "e1-2-family-q-phonics-rule-1-1",
+            "e1-2-family-q-phonics-rule-3-1"
+          ],
+          "correctQuestionIds": [
+            "e1-2-family-q-listen-zh-2",
+            "e1-2-family-q-zh-to-en-4",
+            "e1-2-family-q-zh-to-en-5",
+            "e1-2-family-q-phonics-rule-1-2",
+            "e1-2-family-q-phonics-rule-1-1",
+            "e1-2-family-q-phonics-rule-3-1"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:23:46.294Z"
+        },
+        "e1-2-family-kp2-dialogue": {
+          "kpId": "e1-2-family-kp2-dialogue",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answeredQuestionIds": [
+            "e1-2-family-q-dlg-reply-1-4",
+            "e1-2-family-q-ctx-sent-4",
+            "e1-2-family-q-dlg-listen-1-4",
+            "e1-2-family-q-ctx-sent-3",
+            "e1-2-family-q-dlg-listen-1-2",
+            "e1-2-family-q-dlg-listen-1-1"
+          ],
+          "correctQuestionIds": [
+            "e1-2-family-q-dlg-reply-1-4",
+            "e1-2-family-q-ctx-sent-4",
+            "e1-2-family-q-dlg-listen-1-4",
+            "e1-2-family-q-ctx-sent-3",
+            "e1-2-family-q-dlg-listen-1-2",
+            "e1-2-family-q-dlg-listen-1-1"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:24:29.223Z"
+        },
+        "e1-2-family-kp3-sentence": {
+          "kpId": "e1-2-family-kp3-sentence",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answeredQuestionIds": [
+            "e1-2-family-q-spell-2",
+            "e1-2-family-q-order-1",
+            "e1-2-family-q-order-3",
+            "e1-2-family-q-judge-1",
+            "e1-2-family-q-spell-1",
+            "e1-2-family-q-spell-5"
+          ],
+          "correctQuestionIds": [
+            "e1-2-family-q-spell-2",
+            "e1-2-family-q-order-1",
+            "e1-2-family-q-order-3",
+            "e1-2-family-q-judge-1",
+            "e1-2-family-q-spell-1",
+            "e1-2-family-q-spell-5"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:25:34.271Z"
+        },
+        "e1-3-animals-kp1-phonics": {
+          "kpId": "e1-3-animals-kp1-phonics",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answeredQuestionIds": [
+            "e1-3-animals-q-zh-to-en-2",
+            "e1-3-animals-q-listen-zh-8",
+            "e1-3-animals-q-zh-to-en-1",
+            "e1-3-animals-q-listen-zh-2",
+            "e1-3-animals-q-listen-zh-4",
+            "e1-3-animals-q-zh-to-en-7",
+            "e1-3-animals-q-phonics-rule-2-3",
+            "e1-3-animals-q-phonics-rule-2-1",
+            "e1-3-animals-q-phonics-rule-2-2"
+          ],
+          "correctQuestionIds": [
+            "e1-3-animals-q-zh-to-en-2",
+            "e1-3-animals-q-listen-zh-8",
+            "e1-3-animals-q-zh-to-en-1",
+            "e1-3-animals-q-listen-zh-2",
+            "e1-3-animals-q-listen-zh-4",
+            "e1-3-animals-q-zh-to-en-7",
+            "e1-3-animals-q-phonics-rule-2-3",
+            "e1-3-animals-q-phonics-rule-2-1",
+            "e1-3-animals-q-phonics-rule-2-2"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:26:45.543Z"
+        },
+        "e1-3-animals-kp2-dialogue": {
+          "kpId": "e1-3-animals-kp2-dialogue",
+          "completedGuidedTaskIds": [
+            "e1-3-animals-t2-play"
+          ],
+          "visitedSteps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answeredQuestionIds": [
+            "e1-3-animals-q-dlg-reply-1-2",
+            "e1-3-animals-q-ctx-sent-1",
+            "e1-3-animals-q-ctx-sent-2",
+            "e1-3-animals-q-dlg-listen-1-1",
+            "e1-3-animals-q-dlg-listen-1-2",
+            "e1-3-animals-q-ctx-sent-4"
+          ],
+          "correctQuestionIds": [
+            "e1-3-animals-q-dlg-reply-1-2",
+            "e1-3-animals-q-ctx-sent-1",
+            "e1-3-animals-q-ctx-sent-2",
+            "e1-3-animals-q-dlg-listen-1-1",
+            "e1-3-animals-q-dlg-listen-1-2",
+            "e1-3-animals-q-ctx-sent-4"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:28:04.340Z"
+        },
+        "e1-3-animals-kp3-sentence": {
+          "kpId": "e1-3-animals-kp3-sentence",
+          "completedGuidedTaskIds": [],
+          "visitedSteps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answeredQuestionIds": [
+            "e1-3-animals-q-spell-3",
+            "e1-3-animals-q-order-2",
+            "e1-3-animals-q-order-1",
+            "e1-3-animals-q-order-3",
+            "e1-3-animals-q-judge-2",
+            "e1-3-animals-q-spell-5"
+          ],
+          "correctQuestionIds": [
+            "e1-3-animals-q-spell-3",
+            "e1-3-animals-q-order-2",
+            "e1-3-animals-q-order-1",
+            "e1-3-animals-q-order-3",
+            "e1-3-animals-q-judge-2",
+            "e1-3-animals-q-spell-5"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2026-12-31T14:29:17.855Z"
+        }
+      },
+      "mistakes": {
+        "e1-1-friends-q-listen-zh-8": {
+          "questionId": "e1-1-friends-q-listen-zh-8",
+          "unitId": "e1-1-friends",
+          "kpId": "e1-1-friends-kp1-phonics",
+          "domain": "phonics",
+          "prompt": "点击喇叭听英语发音，选出对应的图意！",
+          "audioText": "share",
+          "correctAnswer": "share",
+          "explanation": [
+            "听到的单词是 share /ʃeə(r)/，意思是“分享” 🎁。",
+            "例句：We can share my toys.（我们可以分享我的玩具。）"
+          ],
+          "labPreset": {
+            "unitId": "e1-1-friends",
+            "kpId": "e1-1-friends-kp1-phonics",
+            "labKind": "phonics-words",
+            "focusWord": "share",
+            "note": "回到拼读实验室多听几遍 share（分享）！"
+          },
+          "wrongAnswers": [
+            "eye"
+          ],
+          "misconceptionId": "en-listening-minimal",
+          "wrongCount": 1,
+          "consecutiveCorrect": 2,
+          "mastered": true,
+          "lastWrongAt": "2026-12-31T14:14:17.573Z",
+          "lastReviewedAt": "2026-12-31T14:15:20.958Z",
+          "nextReviewAt": "2027-01-01T02:14:42.249Z"
+        }
+      },
+      "sessions": [
+        {
+          "unitId": "e1-1-friends",
+          "kpId": "e1-1-friends-kp1-phonics",
+          "domain": "phonics",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 31,
+          "misconceptionCounts": {},
+          "id": "sess-1798726511269-kxox",
+          "completedAt": "2026-12-31T14:15:11.269Z"
+        },
+        {
+          "unitId": "e1-1-friends",
+          "kpId": "e1-1-friends-kp1-phonics",
+          "domain": "phonics",
+          "mode": "mistake-review",
+          "total": 1,
+          "correct": 1,
+          "accuracy": 100,
+          "durationSec": 2,
+          "misconceptionCounts": {},
+          "id": "sess-1798726522374-yb0n",
+          "completedAt": "2026-12-31T14:15:22.374Z"
+        },
+        {
+          "unitId": "e1-1-friends",
+          "kpId": "e1-1-friends-kp1-phonics",
+          "domain": "phonics",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 26,
+          "misconceptionCounts": {},
+          "id": "sess-1798726563324-olz3",
+          "completedAt": "2026-12-31T14:16:03.324Z"
+        },
+        {
+          "unitId": "e1-1-friends",
+          "kpId": "e1-1-friends-kp2-dialogue",
+          "domain": "dialogue",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 59,
+          "misconceptionCounts": {},
+          "id": "sess-1798726636583-i0mg",
+          "completedAt": "2026-12-31T14:17:16.583Z"
+        },
+        {
+          "unitId": "e1-1-friends",
+          "kpId": "e1-1-friends-kp1-phonics",
+          "domain": "phonics",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 46,
+          "misconceptionCounts": {},
+          "id": "sess-1798726861779-v81x",
+          "completedAt": "2026-12-31T14:21:01.779Z"
+        },
+        {
+          "unitId": "e1-1-friends",
+          "kpId": "e1-1-friends-kp2-dialogue",
+          "domain": "dialogue",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 30,
+          "misconceptionCounts": {},
+          "id": "sess-1798726905761-jcgk",
+          "completedAt": "2026-12-31T14:21:45.761Z"
+        },
+        {
+          "unitId": "e1-1-friends",
+          "kpId": "e1-1-friends-kp3-sentence",
+          "domain": "grammar",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 53,
+          "misconceptionCounts": {},
+          "id": "sess-1798726978469-x8oo",
+          "completedAt": "2026-12-31T14:22:58.469Z"
+        },
+        {
+          "unitId": "e1-2-family",
+          "kpId": "e1-2-family-kp1-phonics",
+          "domain": "phonics",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 26,
+          "misconceptionCounts": {},
+          "id": "sess-1798727026290-vahd",
+          "completedAt": "2026-12-31T14:23:46.290Z"
+        },
+        {
+          "unitId": "e1-2-family",
+          "kpId": "e1-2-family-kp2-dialogue",
+          "domain": "dialogue",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 24,
+          "misconceptionCounts": {},
+          "id": "sess-1798727069217-akzp",
+          "completedAt": "2026-12-31T14:24:29.217Z"
+        },
+        {
+          "unitId": "e1-2-family",
+          "kpId": "e1-2-family-kp3-sentence",
+          "domain": "grammar",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 54,
+          "misconceptionCounts": {},
+          "id": "sess-1798727134264-ysz1",
+          "completedAt": "2026-12-31T14:25:34.264Z"
+        },
+        {
+          "unitId": "e1-3-animals",
+          "kpId": "e1-3-animals-kp1-phonics",
+          "domain": "phonics",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 26,
+          "misconceptionCounts": {},
+          "id": "sess-1798727205537-n33p",
+          "completedAt": "2026-12-31T14:26:45.537Z"
+        },
+        {
+          "unitId": "e1-3-animals",
+          "kpId": "e1-3-animals-kp2-dialogue",
+          "domain": "dialogue",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 28,
+          "misconceptionCounts": {},
+          "id": "sess-1798727284334-aag3",
+          "completedAt": "2026-12-31T14:28:04.334Z"
+        },
+        {
+          "unitId": "e1-3-animals",
+          "kpId": "e1-3-animals-kp3-sentence",
+          "domain": "grammar",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 67,
+          "misconceptionCounts": {},
+          "id": "sess-1798727357850-s2nr",
+          "completedAt": "2026-12-31T14:29:17.850Z"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-14T10:35:00.000Z"
+  "updatedAt": "2026-12-31T14:50:53.936Z"
 }
