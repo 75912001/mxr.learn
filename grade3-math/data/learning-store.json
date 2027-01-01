@@ -145,7 +145,9 @@
         },
         "u1-8-kp1-meaning": {
           "kpId": "u1-8-kp1-meaning",
-          "completedGuidedTaskIds": [],
+          "completedGuidedTaskIds": [
+            "frac-meaning-1"
+          ],
           "visitedSteps": [
             0,
             1,
@@ -162,7 +164,12 @@
             "u1-8-kp1-q016",
             "u1-8-kp1-q057",
             "u1-8-kp1-q062",
-            "u1-8-kp1-q096"
+            "u1-8-kp1-q096",
+            "u1-8-kp1-q038",
+            "u1-8-kp1-q030",
+            "u1-8-kp1-q052",
+            "u1-8-kp1-q070",
+            "u1-8-kp1-q086"
           ],
           "correctQuestionIds": [
             "u1-8-kp1-q026",
@@ -174,11 +181,16 @@
             "u1-8-kp1-q016",
             "u1-8-kp1-q057",
             "u1-8-kp1-q062",
-            "u1-8-kp1-q096"
+            "u1-8-kp1-q096",
+            "u1-8-kp1-q038",
+            "u1-8-kp1-q030",
+            "u1-8-kp1-q052",
+            "u1-8-kp1-q070",
+            "u1-8-kp1-q086"
           ],
           "bestAccuracy": 100,
           "stars": 3,
-          "lastStudiedAt": "2026-12-31T14:46:44.114Z"
+          "lastStudiedAt": "2027-01-01T11:39:44.773Z"
         },
         "u1-8-kp2-compare": {
           "kpId": "u1-8-kp2-compare",
@@ -191,15 +203,27 @@
           ],
           "answeredQuestionIds": [
             "u1-8-kp2-q014",
-            "u1-8-kp2-q034"
+            "u1-8-kp2-q034",
+            "u1-8-kp2-q016",
+            "u1-8-kp2-q030",
+            "u1-8-kp2-q023",
+            "u1-8-kp2-q044",
+            "u1-8-kp2-q061",
+            "u1-8-kp2-q086"
           ],
           "correctQuestionIds": [
             "u1-8-kp2-q014",
-            "u1-8-kp2-q034"
+            "u1-8-kp2-q034",
+            "u1-8-kp2-q016",
+            "u1-8-kp2-q030",
+            "u1-8-kp2-q023",
+            "u1-8-kp2-q044",
+            "u1-8-kp2-q061",
+            "u1-8-kp2-q086"
           ],
           "bestAccuracy": 100,
           "stars": 3,
-          "lastStudiedAt": "2026-12-31T14:43:33.887Z"
+          "lastStudiedAt": "2027-01-01T11:42:33.376Z"
         },
         "u2-7-kp1-meaning": {
           "kpId": "u2-7-kp1-meaning",
@@ -237,6 +261,49 @@
           "bestAccuracy": 0,
           "stars": 0,
           "lastStudiedAt": "2026-12-31T14:47:35.814Z"
+        },
+        "u1-4-kp1-addition": {
+          "kpId": "u1-4-kp1-addition",
+          "completedGuidedTaskIds": [
+            "add-task-1"
+          ],
+          "visitedSteps": [
+            0,
+            1
+          ],
+          "answeredQuestionIds": [],
+          "correctQuestionIds": [],
+          "bestAccuracy": 0,
+          "stars": 0,
+          "lastStudiedAt": "2026-12-31T15:18:07.022Z"
+        },
+        "u1-8-kp3-arithmetic": {
+          "kpId": "u1-8-kp3-arithmetic",
+          "completedGuidedTaskIds": [
+            "frac-arith-1"
+          ],
+          "visitedSteps": [
+            3,
+            1,
+            0
+          ],
+          "answeredQuestionIds": [
+            "u1-8-kp3-q006",
+            "u1-8-kp3-q040",
+            "u1-8-kp3-q056",
+            "u1-8-kp3-q078",
+            "u1-8-kp3-q100"
+          ],
+          "correctQuestionIds": [
+            "u1-8-kp3-q006",
+            "u1-8-kp3-q040",
+            "u1-8-kp3-q056",
+            "u1-8-kp3-q078",
+            "u1-8-kp3-q100"
+          ],
+          "bestAccuracy": 100,
+          "stars": 3,
+          "lastStudiedAt": "2027-01-01T11:48:40.984Z"
         }
       },
       "mistakes": {
@@ -298,9 +365,100 @@
           "lastWrongAt": "2026-12-31T14:44:42.576Z",
           "lastReviewedAt": "2026-12-31T14:45:17.225Z",
           "nextReviewAt": "2027-01-01T02:44:50.223Z"
+        },
+        "u1-8-kp2-q016": {
+          "questionId": "u1-8-kp2-q016",
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp2-compare",
+          "prompt": "在括号里填入正确的符号：1/8 （  ） 1/7",
+          "correctAnswer": "<",
+          "explanation": [
+            "分子都是 1，把同一个整体分得份数越多，每一份越小！",
+            "因为 8 > 7，所以 1/8 < 1/7。"
+          ],
+          "labPreset": {
+            "unitId": "u1-8-fractions",
+            "mode": "compare",
+            "shape": "bar",
+            "leftNum": 1,
+            "leftDen": 8,
+            "rightNum": 1,
+            "rightDen": 7,
+            "note": "重叠比较 1/8 和 1/7"
+          },
+          "wrongAnswers": [
+            ">"
+          ],
+          "misconceptionId": "fraction_larger_denom",
+          "wrongCount": 1,
+          "consecutiveCorrect": 2,
+          "mastered": true,
+          "lastWrongAt": "2027-01-01T11:40:12.199Z",
+          "lastReviewedAt": "2027-01-01T11:40:41.975Z",
+          "nextReviewAt": "2027-01-01T23:40:31.224Z"
         }
       },
       "sessions": [
+        {
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp3-arithmetic",
+          "mode": "standard",
+          "total": 5,
+          "correct": 5,
+          "accuracy": 100,
+          "durationSec": 285,
+          "misconceptionCounts": {},
+          "id": "sess_1798804120984",
+          "completedAt": "2027-01-01T11:48:40.984Z"
+        },
+        {
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp2-compare",
+          "mode": "standard",
+          "total": 5,
+          "correct": 5,
+          "accuracy": 100,
+          "durationSec": 97,
+          "misconceptionCounts": {},
+          "id": "sess_1798803753376",
+          "completedAt": "2027-01-01T11:42:33.376Z"
+        },
+        {
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp2-compare",
+          "mode": "mistake-review",
+          "total": 1,
+          "correct": 1,
+          "accuracy": 100,
+          "durationSec": 2,
+          "misconceptionCounts": {},
+          "id": "sess_1798803643219",
+          "completedAt": "2027-01-01T11:40:43.219Z"
+        },
+        {
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp2-compare",
+          "mode": "mistake-review",
+          "total": 1,
+          "correct": 1,
+          "accuracy": 100,
+          "durationSec": 10,
+          "misconceptionCounts": {},
+          "id": "sess_1798803633700",
+          "completedAt": "2027-01-01T11:40:33.700Z"
+        },
+        {
+          "unitId": "u1-8-fractions",
+          "kpId": "u1-8-kp1-meaning",
+          "mode": "standard",
+          "total": 5,
+          "correct": 5,
+          "accuracy": 100,
+          "durationSec": 64,
+          "misconceptionCounts": {},
+          "id": "sess_1798803584773",
+          "completedAt": "2027-01-01T11:39:44.773Z"
+        },
         {
           "unitId": "u2-7-decimals",
           "kpId": "u2-7-kp1-meaning",
@@ -436,5 +594,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-31T14:49:27.918Z"
+  "updatedAt": "2027-01-01T12:54:47.248Z"
 }
