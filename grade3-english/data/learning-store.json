@@ -74,7 +74,9 @@
         },
         "e1-1-friends-kp2-dialogue": {
           "kpId": "e1-1-friends-kp2-dialogue",
-          "completedGuidedTaskIds": [],
+          "completedGuidedTaskIds": [
+            "e1-1-friends-t2-play"
+          ],
           "visitedSteps": [
             0,
             1,
@@ -93,7 +95,10 @@
             "e1-1-friends-q-dlg-listen-1-4",
             "e1-1-friends-q-dlg-listen-2-2",
             "e1-1-friends-q-dlg-listen-1-1",
-            "e1-1-friends-q-ctx-sent-5"
+            "e1-1-friends-q-ctx-sent-5",
+            "e1-1-friends-q-dlg-reply-2-2",
+            "e1-1-friends-q-dlg-listen-2-1",
+            "e1-1-friends-q-ctx-sent-2"
           ],
           "correctQuestionIds": [
             "e1-1-friends-q-dlg-reply-1-4",
@@ -107,11 +112,14 @@
             "e1-1-friends-q-dlg-listen-1-4",
             "e1-1-friends-q-dlg-listen-2-2",
             "e1-1-friends-q-dlg-listen-1-1",
-            "e1-1-friends-q-ctx-sent-5"
+            "e1-1-friends-q-ctx-sent-5",
+            "e1-1-friends-q-dlg-reply-2-2",
+            "e1-1-friends-q-dlg-listen-2-1",
+            "e1-1-friends-q-ctx-sent-2"
           ],
           "bestAccuracy": 100,
           "stars": 3,
-          "lastStudiedAt": "2026-12-31T14:21:45.761Z"
+          "lastStudiedAt": "2027-01-02T09:59:03.014Z"
         },
         "e1-1-friends-kp3-sentence": {
           "kpId": "e1-1-friends-kp3-sentence",
@@ -592,7 +600,9 @@
         },
         "e1-6-numbers-kp2-dialogue": {
           "kpId": "e1-6-numbers-kp2-dialogue",
-          "completedGuidedTaskIds": [],
+          "completedGuidedTaskIds": [
+            "e1-6-numbers-t2-play"
+          ],
           "visitedSteps": [
             0,
             1,
@@ -608,7 +618,7 @@
           ],
           "bestAccuracy": 100,
           "stars": 3,
-          "lastStudiedAt": "2027-01-01T11:34:06.652Z"
+          "lastStudiedAt": "2027-01-02T10:40:50.423Z"
         },
         "e1-6-numbers-kp3-sentence": {
           "kpId": "e1-6-numbers-kp3-sentence",
@@ -1315,9 +1325,22 @@
           "misconceptionCounts": {},
           "id": "sess-1798803331408-5p56",
           "completedAt": "2027-01-01T11:35:31.408Z"
+        },
+        {
+          "unitId": "e1-1-friends",
+          "kpId": "e1-1-friends-kp2-dialogue",
+          "domain": "dialogue",
+          "mode": "standard",
+          "total": 6,
+          "correct": 6,
+          "accuracy": 100,
+          "durationSec": 45,
+          "misconceptionCounts": {},
+          "id": "sess-1798883943014-iljp",
+          "completedAt": "2027-01-02T09:59:03.014Z"
         }
       ]
     }
   },
-  "updatedAt": "2027-01-01T12:55:58.389Z"
+  "updatedAt": "2027-01-02T10:41:01.194Z"
 }

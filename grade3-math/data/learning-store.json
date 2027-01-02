@@ -194,7 +194,9 @@
         },
         "u1-8-kp2-compare": {
           "kpId": "u1-8-kp2-compare",
-          "completedGuidedTaskIds": [],
+          "completedGuidedTaskIds": [
+            "frac-cmp-1"
+          ],
           "visitedSteps": [
             0,
             1,
@@ -223,7 +225,7 @@
           ],
           "bestAccuracy": 100,
           "stars": 3,
-          "lastStudiedAt": "2027-01-01T11:42:33.376Z"
+          "lastStudiedAt": "2027-01-02T10:02:30.375Z"
         },
         "u2-7-kp1-meaning": {
           "kpId": "u2-7-kp1-meaning",
@@ -304,6 +306,21 @@
           "bestAccuracy": 100,
           "stars": 3,
           "lastStudiedAt": "2027-01-01T11:48:40.984Z"
+        },
+        "u2-1-kp1-eight-dirs": {
+          "kpId": "u2-1-kp1-eight-dirs",
+          "completedGuidedTaskIds": [
+            "dir-task-1"
+          ],
+          "visitedSteps": [
+            0,
+            1
+          ],
+          "answeredQuestionIds": [],
+          "correctQuestionIds": [],
+          "bestAccuracy": 0,
+          "stars": 0,
+          "lastStudiedAt": "2027-01-02T10:43:06.889Z"
         }
       },
       "mistakes": {
@@ -594,5 +611,5 @@
       ]
     }
   },
-  "updatedAt": "2027-01-01T12:54:47.248Z"
+  "updatedAt": "2027-01-02T10:43:06.889Z"
 }
